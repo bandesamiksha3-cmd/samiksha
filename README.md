@@ -1,4 +1,4 @@
 # samiksha
 This is my first git repository.
 <br>
-Author- gauri bande
+Author- gauri (apna college)
